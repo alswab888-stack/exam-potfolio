@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alswab Muhammad | Freelance Web Designer Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Alswab<span>.</span>muhammed</a>
+            <nav class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <button id="themeToggle" class="theme-btn" aria-label="Toggle Theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="menu-toggle" id="menuToggle" aria-label="Open Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+  <!-- hero_section -->
+    <section id="home" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="animate-text">Crafting Digital <span class="text-orange">Experiences</span></h1>
+            <p class="animate-subtext">Freelance Web Designer & UI/UX Specialist turning concepts into interactive realities.</p>
+            <div class="hero-btns">
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-secondary">Let's Talk</a>
+            </div>
+        </div>
+    </section>
+ <!-- about section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">About <span class="text-orange">Me</span></h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <h3>Passionate Designer, Clean Coder</h3>
+                    <p>Hello! I am Alswab Muhammad , a freelance web designer focused on building visually compelling, responsive, and performance-optimized digital landscapes. I bridge the gap between creative aesthetic vision and modern UI/UX principles.</p>
+                    <p>Every website I construct focuses on accessibility, clean structural elements, and fluid interactivity to optimize standard conversion flows and leave lasting impressions.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <h4>50+</h4>
+                        <p>Projects Completed</p>
+                    </div>
+                    <div class="stat-card">
+                        <h4>40+</h4>
+                        <p>Happy Clients</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+ <!-- skill section -->
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <h2 class="section-title">My <span class="text-orange">Expertise</span></h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fab fa-html5 skill-icon"></i>
+                    <h3>HTML5 Semantic Layouts</h3>
+                    <p>Structuring accessible, clean web architecture prioritizing optimization standards.</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-css3-alt skill-icon"></i>
+                    <h3>CSS3 & Advanced Styling</h3>
+                    <p>Leveraging modern layouts, fluid typography, transitions, and intricate keyframe animations.</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-layer-group skill-icon"></i>
+                    <h3>Flexbox & Grid Systems</h3>
+                    <p>Engineering multi-device adaptive templates engineered for robust screen compliance.</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-js skill-icon"></i>
+                    <h3>Vanilla JavaScript</h3>
+                    <p>Manipulating DOM elements dynamically to deliver native performance interactive applications.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+  <!-- project section -->
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <h2 class="section-title">Featured <span class="text-orange">Projects</span></h2>
+            
+            <div class="filter-container">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web-design">Web Design</button>
+                <button class="filter-btn" data-filter="ui-ux">UI/UX</button>
+                <button class="filter-btn" data-filter="landing-page">Landing Page</button>
+                <button class="filter-btn" data-filter="portfolio">Portfolio</button>
+            </div>
+
+            <div class="gallery-grid" id="galleryGrid">
+                <div class="project-card" data-category="web-design">
+                    <div class="project-img-wrapper">
+                        <img src="assets/project1 .jpeg" alt="Corporate Web Platform Platform Showcase" class="project-img">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-cat">Web Design</span>
+                        <h3 class="project-title">Corporate Enterprise Portal</h3>
+                    </div>
+                </div>
+                <div class="project-card" data-category="ui-ux">
+                    <div class="project-img-wrapper">
+                        <img src="assets/project2.jpeg" alt="Mobile Dashboard Application Experience Concept Map" class="project-img">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-cat">UI/UX</span>
+                        <h3 class="project-title">Fintech Mobile Dashboard</h3>
+                    </div>
+                </div>
+                <div class="project-card" data-category="landing-page">
+                    <div class="project-img-wrapper">
+                        <img src="assets/project3.jpeg" alt="SaaS Product Feature Presentation Page Screen" class="project-img">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-cat">Landing Page</span>
+                        <h3 class="project-title">SaaS Product Launch Page</h3>
+                    </div>
+                </div>
+                <div class="project-card" data-category="portfolio">
+                    <div class="project-img-wrapper">
+                        <img src="assets/project4.jpeg" alt="Minimalist Creative Studio Showcase Exhibition" class="project-img">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-cat">Portfolio</span>
+                        <h3 class="project-title">Minimalist Photographer Portfolio</h3>
+                    </div>
+                </div>
+                <div class="project-card" data-category="web-design">
+                    <div class="project-img-wrapper">
+                        <img src="assets/project5.jpeg" alt="E-Commerce Storefront Interface Interface Concept Layout" class="project-img">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-cat">Web Design</span>
+                        <h3 class="project-title">E-Commerce Apparel Hub</h3>
+                    </div>
+                </div>
+                <div class="project-card" data-category="landing-page">
+                    <div class="project-img-wrapper">
+                        <img src="assets/project6.jpg" alt="Mobile App Marketing Landing Presentation Structure" class="project-img">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-cat">Landing Page</span>
+                        <h3 class="project-title">Fitness App Interactive Page</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Get In <span class="text-orange">Touch</span></h2>
+            <div class="contact-wrapper">
+                <form id="contactForm" class="contact-form" novalidate>
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" placeholder="Enter your full name">
+                        <span class="error-msg" id="nameError">Name must be at least 3 characters long.</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email address">
+                        <span class="error-msg" id="emailError">Please enter a valid email address.</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Write your project details here..."></textarea>
+                        <span class="error-msg" id="messageError">Message context cannot be left blank.</span>
+                    </div>
+                    <button type="submit" class="btn btn-primary form-submit-btn">Send Message</button>
+                    <div id="formSuccess" class="form-success-alert">Thank you! Your inquiry was submitted successfully.</div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 M.Alswab. All rights reserved. Built with passion.</p>
+            <div class="footer-socials">
+                <a href="https://www.linkedin.com/in/a-alswab-muhammad-759a7634b?utm_source=share_via&utm_content=profile&utm_medium=member_android" aria-label="LinkedIn Profile"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/alswab888-stack" aria-label="GitHub Repositories"><i class="fab fa-github"></i></a>
+               <a href="https://www.instagram.com/_al_swab_?igsh=MTJ1eTFhOTZ2c25oYg==" aria-label="Instagram Profile"><i class="fab fa-instagram"></i></a>
+               <a href="#" aria-label="Instagram Profile"><i class="fab fa-facebook"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <button id="backToTop" class="back-to-top" aria-label="Scroll back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
